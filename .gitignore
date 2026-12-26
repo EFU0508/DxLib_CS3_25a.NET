@@ -30,3 +30,16 @@
 *.exe
 *.out
 *.app
+/.vs/DxLib.NET.slnx/DesignTimeBuild
+/.vs/DxLib.NET.slnx/FileContentIndex
+/.vs/DxLib.NET.slnx/v18/ipch/AutoPCH/4f505a84b3e142bf
+/.vs/DxLib.NET.slnx/v18
+/.vs/ProjectEvaluation
+/DxLib.Native.Windows/x64
+/DxLib.NET/bin
+/DxLib.NET/obj
+/Sample/bin
+/Sample/obj
+/Sample3D/bin
+/Sample3D/obj
+/x64

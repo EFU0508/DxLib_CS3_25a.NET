@@ -136,7 +136,7 @@
       </Command>
     </PreLinkEvent>
     <PostBuildEvent>
-      <Command>copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample2D\bin\$(Configuration)\net10.0\"
+      <Command>copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample\bin\$(Configuration)\net10.0\"
 copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample3D\bin\$(Configuration)\net10.0\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
@@ -164,7 +164,7 @@ copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample3D\bin\$(Configuration)\net10.0\"
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
     <PostBuildEvent>
-      <Command>copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample2D\bin\$(Configuration)\net10.0\"
+      <Command>copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample\bin\$(Configuration)\net10.0\"
 copy /Y "$(TargetPath)" "$(ProjectDir)..\Sample3D\bin\$(Configuration)\net10.0\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
