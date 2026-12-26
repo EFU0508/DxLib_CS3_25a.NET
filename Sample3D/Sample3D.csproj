@@ -12,10 +12,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="GameLgn\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <None Update="GameLabo\Resources\BGM\Build.mp3">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
